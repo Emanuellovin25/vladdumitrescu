@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Curs live gratuit de AI Copywriting · Duminică, 13 decembrie, 20:00 · Academia de Copywriting</title>
 <meta name="description" content="Curs online gratuit cu Vlad Dumitrescu: cum folosești AI ca să scrii texte de marketing pentru companii și cum găsești primii clienți, chiar fără experiență. Duminică, 13 decembrie, ora 20:00.">
-<meta name="theme-color" content="#0a0907">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Curs live gratuit de AI Copywriting cu Vlad Dumitrescu">
 <meta property="og:description" content="Duminică, 13 decembrie, ora 20:00. 90 de minute, online, 100% gratuit.">
@@ -13,424 +13,384 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://i.ytimg.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,600..900&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<!-- Whop tracking, ca pe pagina actuală -->
+<script>
+!function(w,d,s,u,n,a,b){if(w[n])return;a=w[n]={q:[],t:+new Date,s:[],o:u,track:function(){a.q.push([+new Date].concat([].slice.call(arguments)))},setScope:function(){a.s=[].slice.call(arguments).filter(function(x){return typeof x==="string"});a.q.push([+new Date,"setScope"].concat(a.s))},scope:function(){var c=[].slice.call(arguments);return{track:function(){a.q.push([+new Date].concat([].slice.call(arguments)).concat([{__scope:c}]))}}}};b=d.createElement(s);b.async=1;b.src=u+"/s.js";d.getElementsByTagName(s)[0].parentNode.insertBefore(b,d.getElementsByTagName(s)[0])}(window,document,"script","https://t.whop.tw","whop");whop.setScope("biz_P6pJmzKz1Q1GHR");whop.track("page");
+</script>
 <style>
 :root{
-  --bg:#0a0907; --bg-2:#100e0b; --card:#16130f; --card-2:#1c1813;
-  --line:rgba(246,220,154,.14); --line-2:rgba(255,255,255,.07);
-  --ink:#f5f0e6; --ink-2:#d9d1c2; --muted:#a39a8a;
-  --gold:#e2b65c; --gold-hi:#f6dc9a; --gold-lo:#b8862f;
-  --green:#7fd49b; --red:#ef8a7a;
-  --r:16px; --r-lg:24px;
-  --wrap:1200px; --pad:clamp(20px,4vw,40px);
-  --sec:clamp(72px,9vw,120px);
+  --paper:#ffffff; --paper-2:#f7f5f0; --paper-3:#efebe2;
+  --ink:#131313; --ink-2:#383838; --muted:#6a6a6a; --line:#e4dfd4;
+  --hl:#ffe14a; --cta:#ffc61a; --cta-edge:#c98f00; --red:#d0241c; --black:#111111;
+  --wrap:1120px; --text:740px; --pad:clamp(20px,4.5vw,40px); --sec:clamp(72px,10vw,128px);
+  --f-head:"Archivo","Arial Black",Arial,sans-serif;
+  --f-body:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
-  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --f-head:"Inter Tight","Inter",system-ui,sans-serif;
-  --f-num:"Fraunces",Georgia,serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.65 var(--f-body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit}
 button{font:inherit;color:inherit}
-h1,h2,h3{font-family:var(--f-head);letter-spacing:-.025em;line-height:1.08;margin:0;font-weight:800;text-wrap:balance}
+h1,h2,h3{font-family:var(--f-head);font-stretch:90%;font-weight:800;letter-spacing:-.02em;line-height:1.12;margin:0;text-wrap:balance}
 p{margin:0}
+strong,b{font-weight:700}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
-.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--gold);color:#140e04;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+.narrow{max-width:calc(var(--text) + 2*var(--pad))}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--black);color:#fff;padding:10px 16px;border-radius:6px;font-weight:700;text-decoration:none}
 .skip:focus{top:12px}
-:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px;border-radius:6px}
-.gold{background:linear-gradient(180deg,var(--gold-hi),var(--gold) 55%,var(--gold-lo));-webkit-background-clip:text;background-clip:text;color:transparent}
-.serif{font-family:var(--f-num);font-weight:600;letter-spacing:-.01em}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
-.lead{color:var(--ink-2);font-size:clamp(17px,1.5vw,19px);max-width:60ch}
-.muted{color:var(--muted)}
+:focus-visible{outline:3px solid #1a6dff;outline-offset:3px}
+mark,.hl{color:inherit;background:linear-gradient(100deg,rgba(255,225,74,0) 0%,var(--hl) 3%,#ffe768 50%,var(--hl) 96%,rgba(255,225,74,0) 100%);padding:.02em .18em;margin:0 -.06em;border-radius:.2em .35em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.red{color:var(--red)}
+.u-red{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:5px}
+.center{text-align:center}
 
-/* ---------- buttons ---------- */
-.btn{--h:58px;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:var(--h);padding:0 30px;border:0;border-radius:999px;cursor:pointer;text-decoration:none;font:800 15px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;
-  color:#1a1205;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 60%,#c9973f);
-  box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 10px 30px -8px rgba(226,182,92,.55);
-  transition:transform .2s var(--ease),box-shadow .2s var(--ease),filter .2s}
-.btn .arr{transition:transform .2s var(--ease)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 16px 40px -10px rgba(226,182,92,.7);filter:saturate(1.08)}
-.btn:hover .arr{transform:translateX(4px)}
-.btn:active{transform:translateY(0) scale(.98)}
-.btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;border:1px solid var(--line);background:rgba(246,220,154,.04);color:var(--ink);cursor:pointer;text-decoration:none;font:600 15px/1 var(--f-body);transition:border-color .2s,background .2s,transform .2s var(--ease)}
-.btn-ghost:hover{border-color:rgba(246,220,154,.4);background:rgba(246,220,154,.08);transform:translateY(-2px)}
-.btn-ghost:active{transform:scale(.98)}
-.cta-note{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;color:var(--muted)}
-.dot-live{width:8px;height:8px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 0 rgba(229,72,77,.6);animation:pulse 2s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(229,72,77,.55)}70%{box-shadow:0 0 0 9px rgba(229,72,77,0)}100%{box-shadow:0 0 0 0 rgba(229,72,77,0)}}
+/* ---------- CTA ---------- */
+.cta{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:72px;padding:14px 38px;border:0;border-radius:10px;cursor:pointer;text-decoration:none;text-align:center;
+  background:var(--cta);color:var(--black);box-shadow:0 5px 0 var(--cta-edge),0 14px 28px -12px rgba(201,143,0,.7);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.cta .t{font:900 clamp(18px,1.6vw,20px)/1.15 var(--f-head);font-stretch:88%;letter-spacing:.01em;text-transform:uppercase}
+.cta .t .arr{display:inline-block;transition:transform .2s var(--ease)}
+.cta .s{font:600 14.5px/1.2 var(--f-body);color:rgba(17,17,17,.72)}
+.cta:hover{background:#ffcd33;transform:translateY(-2px);box-shadow:0 7px 0 var(--cta-edge),0 18px 32px -12px rgba(201,143,0,.75)}
+.cta:hover .arr{transform:translateX(4px)}
+.cta:active{transform:translateY(4px);box-shadow:0 1px 0 var(--cta-edge),0 6px 14px -8px rgba(201,143,0,.6)}
+.cta-wrap{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:44px}
+.cta-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;font-size:15px;color:var(--muted)}
+.cta-meta span{display:inline-flex;align-items:center;gap:6px}
+.cta-meta svg{color:#1d9d4e}
+.link-btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 4px;border:0;background:none;cursor:pointer;font:700 17px/1 var(--f-body);color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--hl);text-underline-offset:6px;transition:text-decoration-color .2s,color .2s}
+.link-btn:hover{text-decoration-color:var(--ink)}
 
-/* ---------- top strip + nav ---------- */
-.strip{background:linear-gradient(90deg,#1a140a,#2a1f0c 50%,#1a140a);border-bottom:1px solid var(--line);font:700 12px/1.3 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-hi);text-align:center;padding:11px var(--pad)}
-.strip b{color:#fff;font-weight:700}
-.nav{position:sticky;top:0;z-index:50;background:rgba(10,9,7,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line-2)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 17px/1 var(--f-head);letter-spacing:-.01em}
-.brand small{display:block;font:600 11px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
-.nav-links{display:flex;align-items:center;gap:6px}
-.nav-links a{position:relative;text-decoration:none;color:var(--ink-2);font-size:15px;font-weight:500;padding:12px 14px}
-.nav-links a::after{content:"";position:absolute;left:14px;right:14px;bottom:8px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
-.nav-links a:hover{color:var(--ink)}
-.nav-links a:hover::after{transform:scaleX(1)}
-.nav .btn{--h:46px;padding:0 20px;font-size:13px}
+/* ---------- top ---------- */
+.alert{background:var(--black);color:#fff;text-align:center;padding:11px var(--pad);font:700 14px/1.35 var(--f-body);letter-spacing:.01em}
+.alert b{color:var(--hl)}
+.alert .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3b30;margin-right:8px;vertical-align:1px;animation:blink 1.6s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.mast{border-bottom:1px solid var(--line)}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px}
+.logo{font:900 18px/1 var(--f-head);letter-spacing:-.02em;text-decoration:none}
+.logo span{color:var(--red)}
+.mast-when{font-size:15px;color:var(--muted)}
+.mast-when b{color:var(--ink)}
 
 /* ---------- hero ---------- */
-.hero{position:relative;overflow:hidden;padding:clamp(32px,4.5vw,56px) 0 clamp(48px,6vw,72px);min-height:calc(100svh - 110px);display:flex;align-items:center}
-.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:900px;height:900px;background:radial-gradient(closest-side,rgba(226,182,92,.16),transparent 70%);pointer-events:none}
-.hero::after{content:"";position:absolute;left:-200px;bottom:-300px;width:700px;height:700px;background:radial-gradient(closest-side,rgba(226,182,92,.07),transparent 70%);pointer-events:none}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(32px,5vw,72px);align-items:center}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(246,220,154,.05);font:700 12px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-hi)}
-.pill i{font-style:normal;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#1a1205;font-size:11px}
-.hero h1{font-size:clamp(32px,3.6vw,52px);margin:20px 0 18px}
-.hero h1 em{font-style:italic;font-family:var(--f-num);font-weight:600;letter-spacing:-.02em}
-.hero .lead{margin-bottom:22px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 26px;padding:0;list-style:none;font-size:15px;color:var(--ink-2)}
-.facts li{display:flex;align-items:center;gap:8px}
-.facts svg{flex:none;color:var(--gold)}
-.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px 22px}
-.countdown{display:flex;gap:8px}
-.countdown .u{min-width:62px;padding:10px 6px 8px;text-align:center;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
-.countdown b{display:block;font:600 26px/1 var(--f-num);color:var(--gold-hi);font-variant-numeric:tabular-nums}
-.countdown span{display:block;margin-top:6px;font:700 10px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.countdown-label{font:700 11px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
-.proof-link{display:inline-flex;align-items:center;gap:12px;margin-top:26px;text-decoration:none;color:var(--ink-2);font-size:15px}
-.proof-link .faces{display:flex}
-.proof-link .faces img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--bg);margin-left:-10px}
-.proof-link .faces img:first-child{margin-left:0}
-.proof-link b{color:var(--ink)}
-.proof-link u{text-decoration:none;color:var(--gold);background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease)}
-.proof-link:hover u{background-size:100% 1px}
-
-.portrait{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);background:var(--card);box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform .8s var(--ease)}
-.portrait:hover img{transform:scale(1.03)}
-.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,9,7,.85));pointer-events:none}
-.chips{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;display:grid;gap:10px}
-.chip{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:rgba(16,14,11,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);text-decoration:none;text-align:left;cursor:pointer;width:100%;transition:transform .2s var(--ease),border-color .2s}
-.chip:hover{transform:translateY(-2px);border-color:rgba(246,220,154,.4)}
-.chip .play{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#1a1205}
-.chip strong{display:block;font:600 18px/1.15 var(--f-num);color:var(--gold-hi)}
-.chip small{display:block;font-size:13px;color:var(--ink-2);line-height:1.35;margin-top:2px}
-.host-tag{position:absolute;top:16px;left:16px;z-index:2;padding:8px 12px;border-radius:10px;background:rgba(16,14,11,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid var(--line);font-size:13px;line-height:1.3}
-.host-tag b{display:block;font:700 15px/1.2 var(--f-head)}
-.host-tag span{color:var(--gold);font-size:12px;letter-spacing:.06em}
+.hero{padding:clamp(32px,3.4vw,44px) 0 clamp(64px,8vw,96px)}
+.pre{display:block;max-width:760px;margin:0 auto 16px;font:800 15px/1.4 var(--f-head);letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.hero h1{max-width:1080px;margin:0 auto;font-stretch:84%;font-size:clamp(32px,3.2vw,46px);font-weight:900;line-height:1.12;letter-spacing:-.025em}
+.hero .sub{max-width:760px;margin:18px auto 0;font-size:clamp(19px,1.6vw,21px);line-height:1.55;color:var(--ink-2)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,48px);align-items:stretch;max-width:1000px;margin:clamp(32px,3.4vw,40px) auto 0}
+.hero-photo{position:relative;border-radius:12px;overflow:hidden;min-height:360px;background:var(--paper-3)}
+.hero-photo img{position:absolute;inset:0}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;transition:transform .8s var(--ease)}
+.hero-photo:hover img{transform:scale(1.025)}
+.nametag{position:absolute;left:16px;bottom:16px;padding:10px 14px;border-radius:8px;background:#fff;box-shadow:0 8px 24px -10px rgba(0,0,0,.35);line-height:1.25}
+.nametag b{display:block;font:800 16px/1.2 var(--f-head)}
+.nametag span{font-size:14px;color:var(--muted)}
+.ticket{border:2px solid var(--ink);border-radius:14px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
+.ticket-head{padding:12px 24px;border-bottom:2px solid var(--ink);background:var(--hl);font:900 15px/1.2 var(--f-head);letter-spacing:.06em;text-transform:uppercase;text-align:center;border-radius:12px 12px 0 0}
+.ticket-body{padding:20px 24px 22px}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.facts li{display:flex;align-items:center;gap:14px;font-size:18px}
+.facts .ic{flex:none;width:34px;height:34px;border-radius:8px;display:grid;place-items:center;background:var(--paper-2);color:var(--ink)}
+.facts b{font-weight:700}
+.cd{margin:16px 0 18px;padding:14px 0 0;border-top:1px dashed var(--line)}
+.cd-label{font:700 13px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:center;margin-bottom:10px}
+.countdown{display:flex;justify-content:center;gap:8px}
+.countdown .u{flex:1;max-width:84px;padding:9px 4px 7px;text-align:center;border-radius:8px;background:var(--black);color:#fff}
+.countdown b{display:block;font:800 26px/1 var(--f-head);font-variant-numeric:tabular-nums}
+.countdown span{display:block;margin-top:5px;font:600 11px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.ticket .cta{width:100%;padding-left:18px;padding-right:18px}
+.ticket .note{margin-top:12px;text-align:center;font-size:15px;color:var(--muted)}
+.proof{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:clamp(36px,5vw,56px);text-decoration:none;color:var(--ink-2);font-size:17px}
+.proof .thumbs{display:flex}
+.proof .thumbs img{width:54px;height:34px;object-fit:cover;border-radius:6px;border:2px solid #fff;margin-left:-12px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.proof .thumbs img:first-child{margin-left:0}
+.proof u{text-decoration:underline;text-decoration-color:var(--hl);text-decoration-thickness:2px;text-underline-offset:4px;font-weight:700;color:var(--ink)}
+.proof:hover u{text-decoration-color:var(--ink)}
 
 /* ---------- sections ---------- */
-section{position:relative;padding:var(--sec) 0}
-.alt{background:var(--bg-2);border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2)}
-.sec-head{display:grid;gap:18px;max-width:780px;margin-bottom:clamp(36px,5vw,56px)}
-.sec-head h2{font-size:clamp(30px,3.6vw,48px)}
-.sec-head.center{margin-left:auto;margin-right:auto;text-align:center;justify-items:center}
+section{padding:var(--sec) 0}
+.tint{background:var(--paper-2)}
+.dark{background:var(--black);color:#fff}
+.h2{font-size:clamp(30px,3.6vw,46px);font-weight:900}
+.kicker{display:block;margin-bottom:16px;font:800 14px/1.3 var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.intro{max-width:var(--text);margin:22px auto 0;font-size:20px;color:var(--ink-2)}
+.head{text-align:center;margin-bottom:clamp(40px,5vw,64px)}
+.head .h2{max-width:900px;margin:0 auto}
 
-/* results: stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(180deg,rgba(246,220,154,.05),rgba(246,220,154,.01))}
-.stat{padding:clamp(22px,2.6vw,34px);border-left:1px solid var(--line)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:8px 28px;text-align:center;border-left:1px solid rgba(255,255,255,.14)}
 .stat:first-child{border-left:0}
-.stat b{display:block;font:600 clamp(36px,4vw,54px)/1 var(--f-num);letter-spacing:-.02em}
-.stat p{margin-top:12px;font-size:15px;color:var(--ink-2);line-height:1.45}
-.stat p span{color:var(--muted)}
+.stat b{display:block;font:900 clamp(38px,4.4vw,58px)/1 var(--f-head);letter-spacing:-.03em;color:var(--hl)}
+.stat p{margin-top:12px;font-size:17px;line-height:1.4;color:rgba(255,255,255,.86)}
+.stat small{display:block;margin-top:4px;font-size:15px;color:rgba(255,255,255,.55)}
+.dark .src{margin-top:40px;text-align:center;font-size:15px;color:rgba(255,255,255,.55)}
 
-/* timeline */
-.tl-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);margin-top:clamp(56px,7vw,96px);align-items:start}
-.tl-intro{position:sticky;top:110px}
-.tl-intro h3{font-size:clamp(26px,2.8vw,36px);margin:16px 0 16px}
-.tl-intro .btn-ghost{margin-top:26px}
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl::before{content:"";position:absolute;left:111px;top:8px;bottom:8px;width:1px;background:linear-gradient(180deg,var(--gold),rgba(226,182,92,.15))}
-.tl>li{display:grid;grid-template-columns:96px 1fr;gap:30px;padding:0 0 22px}
-.tl>li:last-child{padding-bottom:0}
-.tl-when{position:relative;text-align:right;font:700 12px/1.25 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);padding-top:17px}
-.tl-when::after{content:"";position:absolute;right:-21px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
-.tl-items{display:grid;gap:10px}
-.tl-item{display:flex;align-items:center;gap:16px;width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line-2);background:var(--card);cursor:pointer;text-align:left;transition:transform .2s var(--ease),border-color .2s,background .2s}
-.tl-item:hover{transform:translateY(-2px);border-color:var(--line);background:var(--card-2)}
-.tl-item img{flex:none;width:76px;aspect-ratio:16/9;border-radius:8px;object-fit:cover}
-.tl-item .t{flex:1;min-width:0}
-.tl-item strong{display:block;font:600 20px/1.15 var(--f-num);color:var(--gold-hi)}
-.tl-item small{display:block;font-size:14px;color:var(--ink-2);margin-top:3px;line-height:1.35}
-.tl-item .go{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--gold);transition:background .2s,color .2s}
-.tl-item:hover .go{background:var(--gold);color:#1a1205}
+/* discover */
+.disc{list-style:none;margin:0 auto;padding:0;max-width:820px;display:grid;gap:22px}
+.disc li{display:grid;grid-template-columns:52px 1fr;gap:20px;align-items:start;padding:26px 28px;border:1px solid var(--line);border-radius:12px;background:#fff;transition:transform .2s var(--ease),box-shadow .2s}
+.disc li:hover{transform:translateY(-2px);box-shadow:0 14px 30px -18px rgba(0,0,0,.25)}
+.disc .n{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--hl);font:900 20px/1 var(--f-head)}
+.disc h3{font-size:clamp(21px,2vw,24px);font-weight:800;line-height:1.25}
+.disc p{margin-top:8px;color:var(--ink-2);font-size:18px}
 
 /* videos */
-.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.vcard{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;border:1px solid var(--line-2);background:var(--card);cursor:pointer;text-align:left;padding:0;transition:transform .25s var(--ease),border-color .25s,box-shadow .25s}
-.vcard:hover{transform:translateY(-2px);border-color:var(--line);box-shadow:0 24px 50px -28px rgba(0,0,0,.9)}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.vcard{display:flex;flex-direction:column;text-align:left;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s}
+.vcard:hover{transform:translateY(-2px);box-shadow:0 18px 36px -20px rgba(0,0,0,.35)}
 .vthumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}
 .vthumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
 .vcard:hover .vthumb img{transform:scale(1.03)}
-.vthumb .play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;display:grid;place-items:center;background:rgba(226,182,92,.95);color:#1a1205;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
+.vthumb .play{position:absolute;left:50%;top:50%;width:62px;height:44px;margin:-22px 0 0 -31px;border-radius:12px;display:grid;place-items:center;background:#ff0033;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .2s var(--ease)}
 .vcard:hover .vthumb .play{transform:scale(1.08)}
-.vthumb .dur{position:absolute;right:10px;bottom:10px;padding:4px 7px;border-radius:6px;background:rgba(0,0,0,.78);font:600 12px/1 var(--f-body);color:#fff}
+.vthumb .dur{position:absolute;right:8px;bottom:8px;padding:3px 6px;border-radius:4px;background:rgba(0,0,0,.8);font:600 12.5px/1 var(--f-body);color:#fff}
 .vbody{padding:18px 20px 22px}
-.vname{font:700 12px/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.vbig{display:block;margin-top:10px;font:600 30px/1.05 var(--f-num);letter-spacing:-.015em}
-.vline{margin-top:6px;font-size:15px;color:var(--ink-2);line-height:1.45}
+.vbig{display:block;font:900 26px/1.15 var(--f-head);letter-spacing:-.02em}
+.vline{display:block;margin-top:8px;font-size:17px;line-height:1.45;color:var(--ink-2)}
+.vname{display:block;margin-top:12px;font:700 14px/1 var(--f-body);color:var(--muted)}
 .vgrid .vcard.is-hidden{display:none}
-.more-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:36px}
+.more-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:36px}
 
-/* wins wall */
-.wall{columns:4 240px;column-gap:16px}
-.win{break-inside:avoid;margin:0 0 16px;display:block;width:100%;padding:0;border:1px solid var(--line-2);border-radius:14px;overflow:hidden;background:#1b1a1f;cursor:zoom-in;transition:transform .25s var(--ease),border-color .25s}
-.win:hover{transform:translateY(-2px);border-color:var(--line)}
+/* timeline table */
+.tbl{max-width:860px;margin:0 auto;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:150px 1fr auto;gap:20px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line)}
+.row .when{font:800 15px/1.2 var(--f-head);text-transform:uppercase;letter-spacing:.04em;color:var(--red)}
+.row .what{font-size:18px;color:var(--ink-2)}
+.row .what b{font:800 20px/1.3 var(--f-head);color:var(--ink);margin-right:6px}
+.row .watch{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;font:700 15px/1 var(--f-body);white-space:nowrap;transition:background .2s,border-color .2s,transform .2s var(--ease)}
+.row .watch:hover{background:var(--hl);border-color:var(--hl);transform:translateY(-1px)}
+.row .watch svg{color:#ff0033}
+
+/* wins */
+.wall{columns:4 230px;column-gap:16px}
+.win{break-inside:avoid;margin:0 0 16px;display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;background:#1b1a1f;cursor:zoom-in;box-shadow:0 10px 26px -16px rgba(0,0,0,.45);transition:transform .2s var(--ease),box-shadow .2s}
+.win:hover{transform:translateY(-2px);box-shadow:0 18px 34px -18px rgba(0,0,0,.5)}
 .win img{width:100%;height:auto;transition:transform .6s var(--ease)}
 .win:hover img{transform:scale(1.02)}
 .wall .win.is-hidden{display:none}
 
-/* agenda */
-.agenda{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.ag{position:relative;padding:clamp(24px,3vw,36px);border-radius:var(--r-lg);border:1px solid var(--line-2);background:var(--card);transition:transform .25s var(--ease),border-color .25s}
-.ag:hover{transform:translateY(-2px);border-color:var(--line)}
-.ag .n{font:600 46px/1 var(--f-num);letter-spacing:-.02em}
-.ag h3{font-size:clamp(21px,2vw,25px);margin:18px 0 12px;line-height:1.2}
-.ag p{color:var(--ink-2);font-size:16px}
-.center-cta{display:flex;flex-direction:column;align-items:center;margin-top:clamp(40px,5vw,56px)}
-
-/* host */
-.host-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center}
-.host-photo{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line)}
-.host-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
-.host-photo:hover img{transform:scale(1.03)}
-.host h2{font-size:clamp(30px,3.6vw,48px);margin:16px 0 22px}
-.story{display:grid;gap:16px;color:var(--ink-2);font-size:17px;max-width:58ch}
-.story strong{color:var(--ink)}
-.host-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
-.hs{padding:18px;border-radius:14px;border:1px solid var(--line-2);background:var(--card)}
-.hs b{display:block;font:600 28px/1 var(--f-num);letter-spacing:-.015em}
-.hs span{display:block;margin-top:8px;font-size:14px;color:var(--muted);line-height:1.4}
-.proof-strip{display:flex;align-items:center;gap:16px;margin-top:14px;padding:12px;border-radius:14px;border:1px solid var(--line-2);background:var(--card);cursor:zoom-in;width:100%;text-align:left;transition:transform .2s var(--ease),border-color .2s}
-.proof-strip:hover{transform:translateY(-2px);border-color:var(--line)}
-.proof-strip img{flex:none;width:112px;aspect-ratio:16/10;object-fit:cover;object-position:0 0;border-radius:8px}
-.proof-strip b{display:block;font:600 22px/1.1 var(--f-num);color:var(--gold-hi)}
-.proof-strip span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+/* host letter */
+.letter{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+.letter-photo{position:sticky;top:32px;border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:var(--paper-3)}
+.letter-photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.letter-photo:hover img{transform:scale(1.025)}
+.letter .h2{margin-bottom:26px}
+.copy{display:grid;gap:20px;font-size:20px;line-height:1.7;color:var(--ink-2)}
+.copy strong{color:var(--ink)}
+.sign{margin-top:8px;font:800 20px/1.3 var(--f-head);color:var(--ink)}
+.sign span{display:block;font:400 16px/1.4 var(--f-body);color:var(--muted)}
+.receipt{display:flex;align-items:center;gap:16px;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;cursor:zoom-in;text-align:left;width:100%;transition:transform .2s var(--ease),box-shadow .2s}
+.receipt:hover{transform:translateY(-2px);box-shadow:0 12px 26px -16px rgba(0,0,0,.3)}
+.receipt img{flex:none;width:120px;aspect-ratio:16/10;object-fit:cover;object-position:0 0;border-radius:6px}
+.receipt b{display:block;font:900 22px/1.1 var(--f-head)}
+.receipt span{display:block;margin-top:4px;font-size:15px;color:var(--muted);line-height:1.4}
 
 /* fit */
-.fit{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
-.fit-card{padding:clamp(24px,3vw,40px);border-radius:var(--r-lg);border:1px solid var(--line-2);background:var(--card)}
-.fit-card.yes{border-color:rgba(127,212,155,.22);background:linear-gradient(180deg,rgba(127,212,155,.06),transparent 60%),var(--card)}
-.fit-card h3{font-size:clamp(22px,2.2vw,28px);margin-bottom:22px}
-.fit-card ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.fit-card li{display:flex;gap:14px;align-items:flex-start;color:var(--ink-2);font-size:16.5px;line-height:1.5}
-.fit-card li i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:800;margin-top:1px}
-.yes li i{background:rgba(127,212,155,.15);color:var(--green)}
-.no li i{background:rgba(239,138,122,.13);color:var(--red)}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:960px;margin:0 auto}
+.fit-col{padding:32px 32px 34px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.fit-col.yes{border:2px solid #1d9d4e}
+.fit-col h3{font-size:24px;margin-bottom:20px}
+.fit-col ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.fit-col li{display:flex;gap:12px;align-items:flex-start;font-size:18px;line-height:1.5;color:var(--ink-2)}
+.fit-col li i{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px;margin-top:1px}
+.yes li i{background:#1d9d4e;color:#fff}
+.no li i{background:#f3d3d1;color:var(--red)}
 
-/* final */
-.final{text-align:center;overflow:hidden}
-.final::before{content:"";position:absolute;left:50%;top:0;width:1100px;height:700px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(226,182,92,.14),transparent 70%);pointer-events:none}
-.final .wrap{position:relative}
-.final h2{font-size:clamp(34px,4.4vw,58px);max-width:18ch;margin:18px auto 18px}
-.final .lead{margin:0 auto 34px}
-.final .countdown{justify-content:center;margin:0 0 30px}
-.final .countdown .u{min-width:78px;padding:14px 8px 12px}
-.final .countdown b{font-size:34px}
-.faq{max-width:780px;margin:clamp(64px,8vw,96px) auto 0;text-align:left;border-top:1px solid var(--line-2)}
-.faq details{border-bottom:1px solid var(--line-2)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 18px/1.35 var(--f-head);letter-spacing:-.01em}
+/* final box */
+.final-box{max-width:820px;margin:0 auto;padding:clamp(32px,5vw,56px) clamp(22px,5vw,56px);border:3px dashed var(--ink);border-radius:16px;background:#fff;text-align:center}
+.final-box .h2{font-size:clamp(28px,3.4vw,42px)}
+.final-box .intro{margin-top:16px}
+.final-box .countdown{margin:28px auto 4px;max-width:380px}
+.final-box .cta-wrap{margin-top:30px}
+
+/* faq */
+.faq{max-width:var(--text);margin:0 auto;border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 2px;font:800 20px/1.35 var(--f-head)}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--gold);font:400 20px/1 var(--f-body);transition:transform .25s var(--ease),background .2s}
-.faq summary:hover::after{background:rgba(246,220,154,.08)}
+.faq summary::after{content:"+";flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--paper-2);font:700 22px/1 var(--f-body);transition:transform .25s var(--ease),background .2s}
+.faq summary:hover::after{background:var(--hl)}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 52px 22px 0;color:var(--ink-2)}
+.faq details p{padding:0 48px 24px 2px;color:var(--ink-2);font-size:18.5px}
 
-/* footer */
-footer{padding:48px 0 calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--line-2);font-size:13px;color:var(--muted)}
-footer .disc{max-width:900px;margin:0 auto 26px;text-align:center;line-height:1.65}
+/* ps */
+.ps{max-width:var(--text);margin:0 auto;font-size:20px;line-height:1.7;color:var(--ink-2)}
+.ps p+p{margin-top:18px}
+.ps .lbl{font:900 22px/1 var(--f-head);color:var(--ink);margin-right:6px}
+
+footer{padding:48px 0 calc(40px + env(safe-area-inset-bottom));background:var(--paper-2);border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .disc-txt{max-width:900px;margin:0 auto 26px;text-align:center;line-height:1.65}
 .anpc{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-bottom:18px}
 .anpc a{display:block;transition:transform .2s var(--ease)}
 .anpc a:hover{transform:translateY(-2px)}
 .anpc img{height:48px;width:auto;border-radius:4px}
-footer .copy{text-align:center}
+footer .copyr{text-align:center}
 
-/* sticky mobile bar */
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(10,9,7,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s var(--ease)}
+/* sticky mobile */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -10px 30px -12px rgba(0,0,0,.25);transform:translateY(115%);transition:transform .3s var(--ease)}
 .mbar.show{transform:none}
-.mbar .when{flex:1;min-width:0;font-size:12.5px;line-height:1.3;color:var(--ink-2)}
-.mbar .when b{display:block;color:var(--gold-hi);font:700 13.5px/1.2 var(--f-body)}
-.mbar .btn{--h:48px;padding:0 18px;font-size:13px;flex:none}
+.mbar .cta{width:100%;min-height:58px;padding:10px 16px}
+.mbar .cta .t{font-size:17px}
+.mbar .cta .s{font-size:13px}
 
-/* dialogs */
+/* dialogs (video, imagine) */
 dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:100%;color:var(--ink)}
-dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
+dialog::backdrop{background:rgba(10,10,10,.82)}
 .dlg-inner{position:relative}
-.dlg-video{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.dlg-video{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
 .dlg-video iframe{width:100%;height:100%;border:0;display:block}
 .dlg-img{display:flex;justify-content:center}
-.dlg-img img{max-height:86vh;width:auto;border-radius:14px;border:1px solid var(--line)}
-.dlg-close{position:absolute;top:-56px;right:0;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(16,14,11,.9);color:var(--ink);cursor:pointer;font-size:22px;line-height:1;display:grid;place-items:center;transition:background .2s,transform .2s}
-.dlg-close:hover{background:var(--gold);color:#1a1205}
+.dlg-img img{max-height:86vh;width:auto;border-radius:10px}
+.dlg-close{position:absolute;top:-56px;right:0;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);cursor:pointer;font-size:24px;line-height:1;display:grid;place-items:center;transition:background .2s,transform .2s}
+.dlg-close:hover{background:var(--hl)}
 .dlg-close:active{transform:scale(.95)}
 
-/* ---------- formular înscriere ---------- */
-.fdlg{max-width:640px;width:calc(100% - 32px);overflow:visible}
-.fdlg::backdrop{background:rgba(5,4,3,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);animation:ffade .35s ease}
+/* ---------- formular ---------- */
+.fdlg{max-width:620px;width:calc(100% - 32px);overflow:visible}
+.fdlg::backdrop{background:rgba(10,10,10,.72);animation:ffade .3s ease}
 @keyframes ffade{from{opacity:0}}
-.fbox{position:relative;display:flex;flex-direction:column;min-height:560px;padding:20px 32px 32px;border-radius:26px;border:1px solid var(--line);
-  background:radial-gradient(120% 70% at 100% 0%,rgba(226,182,92,.13),transparent 60%),linear-gradient(180deg,#14110d,#0c0a08);
-  box-shadow:0 50px 120px -30px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.02) inset;overflow:hidden}
-.fdlg[open] .fbox{animation:fpop .5s var(--ease)}
-@keyframes fpop{from{opacity:0;transform:translateY(24px) scale(.97)}}
+.fbox{position:relative;display:flex;flex-direction:column;min-height:540px;padding:18px 32px 32px;border-radius:16px;background:#fff;box-shadow:0 40px 100px -30px rgba(0,0,0,.6);overflow:hidden}
+.fdlg[open] .fbox{animation:fpop .45s var(--ease)}
+@keyframes fpop{from{opacity:0;transform:translateY(22px) scale(.98)}}
 .fhead{display:flex;align-items:center;gap:12px;min-height:44px}
-.fmeta{flex:1;display:flex;align-items:center;gap:10px;font:700 11.5px/1.3 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-hi)}
-.fback,.fclose{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);background:rgba(255,255,255,.03);color:var(--ink);cursor:pointer;font-size:20px;line-height:1;transition:background .2s,border-color .2s,transform .2s var(--ease)}
-.fback:hover,.fclose:hover{background:rgba(246,220,154,.1);border-color:var(--line)}
+.fmeta{flex:1;display:flex;align-items:center;gap:10px;font:800 13px/1.3 var(--f-head);letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.fmeta .dot-live{width:8px;height:8px;border-radius:50%;background:#ff3b30;animation:blink 1.6s ease-in-out infinite}
+.fback,.fclose{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:0;background:var(--paper-2);color:var(--ink);cursor:pointer;font-size:20px;line-height:1;transition:background .2s,transform .2s var(--ease)}
+.fback:hover,.fclose:hover{background:var(--paper-3)}
 .fback:active,.fclose:active{transform:scale(.94)}
 .fback[hidden]{display:none}
-.fprog{height:3px;margin:16px 0 10px;border-radius:3px;background:rgba(255,255,255,.07);overflow:hidden}
-.fprog i{display:block;height:100%;width:6%;border-radius:3px;background:linear-gradient(90deg,var(--gold-lo),var(--gold-hi));box-shadow:0 0 14px rgba(246,220,154,.6);transition:width .6s var(--ease)}
-.fcount{font:600 12px/1 var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fprog{height:6px;margin:14px 0 10px;border-radius:6px;background:var(--paper-3);overflow:hidden}
+.fprog i{display:block;height:100%;width:6%;border-radius:6px;background:var(--cta);transition:width .6s var(--ease)}
+.fcount{font:700 13px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .js-optin-form{flex:1;display:grid;margin-top:18px}
-.fstep{grid-area:1/1;align-self:center;opacity:0;visibility:hidden;transform:translateY(30px);filter:blur(6px);
-  transition:opacity .4s ease,transform .55s var(--ease),filter .4s ease,visibility 0s linear .45s}
-.fstep.from-up{transform:translateY(-30px)}
-.fstep.leave-up{transform:translateY(-30px)}
-.fstep.leave-down{transform:translateY(30px)}
-.fstep.is-on{opacity:1;visibility:visible;transform:none;filter:none;transition:opacity .45s ease .08s,transform .6s var(--ease) .04s,filter .45s ease .08s,visibility 0s}
-.fq{display:block;font:800 clamp(24px,3.4vw,32px)/1.18 var(--f-head);letter-spacing:-.02em;color:var(--ink)}
-.fq sup{color:var(--gold);font-size:.6em;margin-left:2px}
-.fnum{display:inline-flex;align-items:center;gap:4px;margin-right:12px;font:700 15px/1 var(--f-body);color:var(--gold);vertical-align:.32em}
-.fhint{margin-top:10px;color:var(--muted);font-size:15.5px}
-.fstep input[type=text],.fstep input[type=email],.fstep input[type=tel]{display:block;width:100%;margin-top:26px;padding:10px 0 12px;border:0;border-bottom:2px solid rgba(246,220,154,.22);border-radius:0;background:transparent;color:var(--gold-hi);
-  font:500 clamp(22px,3vw,28px)/1.3 var(--f-body);outline:none;transition:border-color .25s}
-.fstep input::placeholder{color:rgba(163,154,138,.45)}
-.fstep input:focus{border-bottom-color:var(--gold-hi)}
-.fstep input:focus-visible{outline:none}
-.fstep input[aria-invalid=true]{border-bottom-color:var(--red)}
-.ferr{min-height:22px;margin-top:10px;font-size:14px;color:var(--red)}
+.fstep{grid-area:1/1;align-self:center;opacity:0;visibility:hidden;transform:translateY(26px);
+  transition:opacity .35s ease,transform .5s var(--ease),visibility 0s linear .4s}
+.fstep.from-up,.fstep.leave-up{transform:translateY(-26px)}
+.fstep.leave-down{transform:translateY(26px)}
+.fstep.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .4s ease .08s,transform .55s var(--ease) .04s,visibility 0s}
+.fq{display:block;font:900 clamp(24px,3.2vw,30px)/1.2 var(--f-head);font-stretch:90%;letter-spacing:-.02em;color:var(--ink)}
+.fq sup{color:var(--red);font-size:.6em;margin-left:2px}
+.fnum{display:inline-block;margin-right:10px;padding:2px 8px;border-radius:6px;background:var(--hl);font:800 15px/1.4 var(--f-head);vertical-align:.25em}
+.fhint{margin-top:10px;color:var(--muted);font-size:17px}
+.fstep input[type=text],.fstep input[type=email],.fstep input[type=tel]{display:block;width:100%;margin-top:24px;padding:14px 16px;border:2px solid var(--line);border-radius:10px;background:var(--paper-2);color:var(--ink);
+  font:600 clamp(19px,2.4vw,22px)/1.3 var(--f-body);outline:none;transition:border-color .2s,background .2s,box-shadow .2s}
+.fstep input::placeholder{color:#a3a09a;font-weight:400}
+.fstep input:focus{border-color:var(--ink);background:#fff;box-shadow:0 0 0 4px rgba(255,225,74,.6)}
+.fstep input[aria-invalid=true]{border-color:var(--red);box-shadow:0 0 0 4px rgba(208,36,28,.12)}
+.ferr{min-height:22px;margin-top:10px;font-size:15.5px;font-weight:600;color:var(--red)}
 .ferr:empty{min-height:0}
-.factions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:22px}
-.fok{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:0;border-radius:12px;cursor:pointer;
-  font:800 15px/1 var(--f-body);letter-spacing:.04em;color:#1a1205;background:linear-gradient(180deg,var(--gold-hi),var(--gold) 60%,#c9973f);box-shadow:0 10px 28px -10px rgba(226,182,92,.7);transition:transform .2s var(--ease),box-shadow .2s,filter .2s}
-.fok:hover{transform:translateY(-2px);box-shadow:0 14px 34px -10px rgba(226,182,92,.85)}
-.fok:active{transform:scale(.97)}
-.fok .sp{display:none;width:18px;height:18px;border-radius:50%;border:2.5px solid rgba(26,18,5,.25);border-top-color:#1a1205;animation:spin .7s linear infinite}
-.fok.is-loading .lb{opacity:.0}
+.factions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
+.fok{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border:0;border-radius:10px;cursor:pointer;
+  font:900 17px/1 var(--f-head);letter-spacing:.02em;text-transform:uppercase;color:var(--black);background:var(--cta);box-shadow:0 4px 0 var(--cta-edge);transition:transform .12s ease,box-shadow .12s ease,background .2s}
+.fok:hover{background:#ffcd33;transform:translateY(-1px);box-shadow:0 5px 0 var(--cta-edge)}
+.fok:active{transform:translateY(3px);box-shadow:0 1px 0 var(--cta-edge)}
+.fok .sp{display:none;width:20px;height:20px;border-radius:50%;border:3px solid rgba(17,17,17,.2);border-top-color:var(--black);animation:spin .7s linear infinite}
+.fok.is-loading .lb{opacity:0}
 .fok.is-loading .sp{display:block;position:absolute}
 .fok:disabled{cursor:progress}
 @keyframes spin{to{transform:rotate(360deg)}}
-.fenter{font-size:13px;color:var(--muted)}
-.fenter b{color:var(--ink-2);font-weight:600}
-.fskip{min-height:44px;padding:0 6px;border:0;background:none;color:var(--ink-2);cursor:pointer;font:600 15px/1 var(--f-body);text-decoration:underline;text-decoration-color:rgba(246,220,154,.35);text-underline-offset:5px;transition:color .2s,text-decoration-color .2s}
-.fskip:hover{color:var(--ink);text-decoration-color:var(--gold)}
-.opts{display:grid;gap:9px;margin-top:22px}
-.opt{position:relative;display:flex;align-items:center;gap:14px;min-height:52px;padding:8px 14px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.035);cursor:pointer;font-size:16.5px;color:var(--ink);
-  transition:background .2s,border-color .2s,transform .2s var(--ease)}
-.opt:hover{background:rgba(246,220,154,.07);border-color:var(--line);transform:translateX(3px)}
+.fenter{font-size:15px;color:var(--muted)}
+.fenter b{color:var(--ink);font-weight:700}
+.fskip{min-height:44px;padding:0 6px;border:0;background:none;color:var(--ink-2);cursor:pointer;font:700 16px/1 var(--f-body);text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .2s}
+.fskip:hover{text-decoration-color:var(--ink)}
+.opts{display:grid;gap:8px;margin-top:20px}
+.opt{position:relative;display:flex;align-items:center;gap:14px;min-height:50px;padding:8px 14px;border-radius:10px;border:2px solid var(--line);background:#fff;cursor:pointer;font-size:18px;font-weight:600;color:var(--ink);transition:background .15s,border-color .15s,transform .15s var(--ease)}
+.opt:hover{border-color:#cfc8b8;background:var(--paper-2)}
 .opt input{position:absolute;opacity:0;pointer-events:none}
-.opt .k{flex:none;width:28px;height:28px;border-radius:7px;display:grid;place-items:center;border:1px solid rgba(246,220,154,.3);font:700 12.5px/1 var(--f-body);color:var(--gold-hi);transition:background .2s,color .2s}
-.opt .tick{margin-left:auto;opacity:0;transform:scale(.5);color:var(--gold-hi);transition:opacity .2s,transform .3s var(--ease)}
-.opt:has(input:checked){border-color:rgba(246,220,154,.6);background:rgba(226,182,92,.13)}
-.opt:has(input:checked) .k{background:var(--gold);color:#1a1205;border-color:var(--gold)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:6px;display:grid;place-items:center;border:2px solid var(--line);font:800 13px/1 var(--f-head);color:var(--muted);transition:background .15s,color .15s,border-color .15s}
+.opt .tick{margin-left:auto;opacity:0;transform:scale(.5);color:var(--black);transition:opacity .2s,transform .3s var(--ease)}
+.opt:has(input:checked){border-color:var(--ink);background:#fff8d6}
+.opt:has(input:checked) .k{background:var(--ink);border-color:var(--ink);color:#fff}
 .opt:has(input:checked) .tick{opacity:1;transform:none}
-.opt:has(input:focus-visible){outline:2px solid var(--gold-hi);outline-offset:2px}
-.opt.pop{animation:optpop .45s var(--ease)}
-@keyframes optpop{0%{transform:scale(1)}30%{transform:scale(.97)}60%{transform:scale(1.015)}100%{transform:scale(1)}}
+.opt:has(input:focus-visible){outline:3px solid #1a6dff;outline-offset:2px}
+.opt.pop{animation:optpop .4s var(--ease)}
+@keyframes optpop{30%{transform:scale(.98)}60%{transform:scale(1.01)}}
 .fstep.shake{animation:shake .45s ease}
 @keyframes shake{10%,90%{translate:-2px 0}20%,80%{translate:4px 0}30%,50%,70%{translate:-7px 0}40%,60%{translate:7px 0}}
 .fdone{text-align:center;display:grid;justify-items:center;gap:14px}
-.fdone svg{width:92px;height:92px}
-.fdone .c{stroke:var(--gold);stroke-width:2.5;fill:rgba(226,182,92,.08);stroke-dasharray:283;stroke-dashoffset:283}
-.fdone .m{stroke:var(--gold-hi);stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
-.fdone.is-on .c{animation:draw .7s var(--ease) .15s forwards}
-.fdone.is-on .m{animation:draw .45s var(--ease) .7s forwards}
+.fdone svg{width:96px;height:96px}
+.fdone .c{stroke:#1d9d4e;stroke-width:4;fill:#e8f6ee;stroke-dasharray:283;stroke-dashoffset:283}
+.fdone .m{stroke:#1d9d4e;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:60;stroke-dashoffset:60}
+.fdone.is-on .c{animation:draw .6s var(--ease) .15s forwards}
+.fdone.is-on .m{animation:draw .4s var(--ease) .65s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-.fdone h3{font-size:clamp(26px,3.4vw,34px)}
+.fdone h3{font-size:clamp(26px,3.4vw,32px);font-weight:900}
 .fdone p{color:var(--ink-2);max-width:34ch}
-.fdone .mini{display:inline-flex;align-items:center;gap:10px;margin-top:6px;font-size:14px;color:var(--muted)}
-.fdone .mini i{width:14px;height:14px;border-radius:50%;border:2px solid rgba(246,220,154,.25);border-top-color:var(--gold);animation:spin .8s linear infinite}
-.fsafe{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:12.5px;color:var(--muted)}
+.fdone .mini{display:inline-flex;align-items:center;gap:10px;margin-top:4px;font-size:15px;color:var(--muted)}
+.fdone .mini i{width:14px;height:14px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--ink);animation:spin .8s linear infinite}
+.fsafe{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;color:var(--muted)}
+
+/* entrance */
+[data-enter]>*{opacity:0;transform:translateY(14px);animation:enter .7s var(--ease) forwards}
+[data-enter]>*:nth-child(2){animation-delay:.07s}[data-enter]>*:nth-child(3){animation-delay:.14s}[data-enter]>*:nth-child(4){animation-delay:.21s}[data-enter]>*:nth-child(5){animation-delay:.28s}
+@keyframes enter{to{opacity:1;transform:none}}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;max-width:560px;margin-left:auto;margin-right:auto}
+  .hero-grid .ticket{order:-1}
+  .hero-photo{min-height:0;aspect-ratio:4/3.6}
+  .stats{grid-template-columns:repeat(2,1fr);gap:36px 0}
+  .stat:nth-child(3){border-left:0}
+  .vgrid{grid-template-columns:repeat(2,1fr)}
+  .letter{grid-template-columns:1fr}
+  .letter-photo{position:relative;top:auto;max-width:460px;aspect-ratio:4/4}
+}
 @media (max-width:640px){
+  body{font-size:18px}
+  .alert{font-size:13px}
+  .mast-when{display:none}
+  .pre{font-size:13.5px}
+  .ticket{box-shadow:5px 5px 0 var(--ink)}
+  .ticket-body{padding:20px 18px 22px}
+  .facts li{font-size:17px}
+  .cta{padding:12px 18px;width:100%}
+  .proof{flex-direction:column;text-align:center;gap:10px}
+  .stat{padding:8px 12px}
+  .vgrid{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr auto;gap:6px 14px;padding:16px 2px}
+  .row .when{grid-column:1/-1}
+  .row .what b{display:block}
+  .row .watch{width:48px;height:48px;padding:0;justify-content:center;font-size:0;gap:0}
+  .row .watch svg{width:18px;height:18px}
+  .wall{columns:2;column-gap:10px}
+  .win{margin-bottom:10px;border-radius:8px}
+  .copy{font-size:18.5px}
+  .fit{grid-template-columns:1fr}
+  .fit-col{padding:26px 22px}
+  .final-box{border-width:2px}
+  .faq summary{font-size:18px}
+  .faq details p{padding-right:8px;font-size:17.5px}
+  .ps{font-size:18.5px}
+  .mbar{display:block}
+  footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
   .fdlg{width:100%;max-width:none;height:100%;max-height:none;margin:0}
-  .fbox{min-height:100%;border-radius:0;border:0;padding:max(12px,env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom))}
+  .fbox{min-height:100%;border-radius:0;padding:max(12px,env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom))}
   .js-optin-form{margin-top:10px}
-  .fstep{align-self:start;padding-top:4vh}
+  .fstep{align-self:start;padding-top:3vh}
   .fdone{align-self:center}
   .fok{width:100%}
   .fenter{display:none}
   .factions .fskip{width:100%}
-  .opt{min-height:50px}
-}
-
-/* entrance */
-[data-enter]>*{opacity:0;transform:translateY(16px);animation:enter .8s var(--ease) forwards}
-[data-enter]>*:nth-child(2){animation-delay:.08s}[data-enter]>*:nth-child(3){animation-delay:.16s}[data-enter]>*:nth-child(4){animation-delay:.24s}[data-enter]>*:nth-child(5){animation-delay:.32s}[data-enter]>*:nth-child(6){animation-delay:.4s}[data-enter]>*:nth-child(7){animation-delay:.48s}
-.hero-media{opacity:0;transform:translateY(20px) scale(.985);animation:enter 1s .2s var(--ease) forwards}
-@keyframes enter{to{opacity:1;transform:none}}
-
-/* ---------- responsive ---------- */
-@media (max-width:1024px){
-  .nav-links a{display:none}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .stat:nth-child(3){border-left:0}
-  .stat:nth-child(n+3){border-top:1px solid var(--line)}
-  .vgrid{grid-template-columns:repeat(2,1fr)}
-  .tl-grid{grid-template-columns:1fr}
-  .tl-intro{position:static}
-}
-@media (max-width:860px){
-  .hero{min-height:0}
-  .hero-grid{grid-template-columns:1fr}
-  .hero-media{max-width:520px;width:100%;margin:0 auto}
-  .host-grid{grid-template-columns:1fr}
-  .host-photo{max-width:520px;width:100%;aspect-ratio:4/4.4}
-  .fit{grid-template-columns:1fr}
-  .agenda{grid-template-columns:1fr}
-}
-@media (max-width:640px){
-  body{font-size:16px}
-  .strip{font-size:10.5px;letter-spacing:.1em}
-  .nav .btn{display:none}
-  .hero-cta{flex-direction:column;align-items:stretch}
-  .hero-cta .btn{width:100%}
-  .countdown .u{flex:1;min-width:0}
-  .stats{grid-template-columns:1fr 1fr}
-  .stat b{font-size:34px}
-  .vgrid{grid-template-columns:1fr}
-  .tl::before{left:12px}
-  .tl>li{grid-template-columns:1fr;gap:10px;padding-left:34px}
-  .tl-when{text-align:left;padding-top:0}
-  .tl-when::after{right:auto;left:-27px;top:1px}
-  .tl-item img{width:64px}
-  .wall{columns:2;column-gap:10px}
-  .win{margin-bottom:10px;border-radius:10px}
-  .host-stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
-  .hs{padding:14px 12px}
-  .hs b{font-size:22px}
-  .hs span{font-size:12.5px}
-  .final .countdown .u{min-width:0}
-  .final .btn{width:100%}
-  .mbar{display:flex}
-  footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
-  .dlg-close{top:-52px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  [data-enter]>*,.hero-media{opacity:1!important;transform:none!important}
+  [data-enter]>*{opacity:1!important;transform:none!important}
   .fdone .c,.fdone .m{stroke-dashoffset:0!important}
-  .fstep{filter:none!important}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#continut">Sari la conținut</a>
 
-<div class="strip">Curs online 100% gratuit · <b>Duminică, 13 decembrie, ora 20:00</b></div>
-
-<header class="nav">
+<div class="alert"><span class="dot" aria-hidden="true"></span>Curs live <b>100% gratuit</b> · Duminică, 13 decembrie, ora 20:00 · Online</div>
+<header class="mast">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Academia de Copywriting, începutul paginii">
-      <span><small>Curs live</small>Academia de Copywriting</span>
-    </a>
-    <nav class="nav-links" aria-label="Secțiuni">
-      <a href="#rezultate">Rezultate</a>
-      <a href="#interviuri">Interviuri</a>
-      <a href="#program">Ce afli</a>
-      <a href="#gazda">Gazda</a>
-      <button class="btn js-optin" type="button">Rezervă-ți locul <span class="arr" aria-hidden="true">→</span></button>
-    </nav>
+    <a class="logo" href="#top">Academia de Copywriting<span>.</span></a>
+    <div class="mast-when">Cursul live începe <b>duminică, la 20:00</b></div>
   </div>
 </header>
 
@@ -438,233 +398,172 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
 
 <!-- ================= HERO ================= -->
 <section class="hero" id="top">
+  <div class="wrap center" data-enter>
+    <span class="pre">Pentru oricine vrea un venit din online, chiar fără experiență:</span>
+    <h1>Cum oameni obișnuiți folosesc AI ca să construiască business&#8209;uri de peste <mark>100.000€/an</mark> scriind texte de marketing pentru companii</h1>
+    <p class="sub">Fără experiență anterioară, fără cunoștințe tehnice și <span class="u-red">fără talent la scris</span>. Duminică seara, Vlad Dumitrescu îți arată live, în 90 de minute, tot sistemul.</p>
+  </div>
   <div class="wrap hero-grid">
-    <div data-enter>
-      <span class="pill"><i aria-hidden="true">AI</i>AI-ul a schimbat regulile</span>
-      <h1>Cum oameni obișnuiți folosesc AI ca să construiască business&#8209;uri de peste <em class="gold">100.000€/an</em> scriind texte de marketing pentru companii</h1>
-      <p class="lead">Fără experiență anterioară, fără cunoștințe tehnice și fără talent la scris. În 90 de minute, live, Vlad Dumitrescu îți arată tot sistemul.</p>
-      <ul class="facts">
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Duminică, 13 decembrie</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Ora 20:00 · 90 de minute</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Online · 100% gratuit</li>
-      </ul>
-      <div class="hero-cta">
-        <button class="btn js-optin" type="button">Vreau locul meu gratuit <span class="arr" aria-hidden="true">→</span></button>
-        <div>
-          <div class="countdown-label">Cursul începe în</div>
-          <div class="countdown js-countdown" aria-live="off">
+    <div class="hero-photo">
+      <img src="assets/vlad.jpg" alt="Vlad Dumitrescu, fondatorul Academiei de Copywriting" width="1100" height="1522" fetchpriority="high">
+      <div class="nametag"><b>Vlad Dumitrescu</b><span>Gazda cursului · Academia de Copywriting</span></div>
+    </div>
+    <div class="ticket">
+      <div class="ticket-head">Curs live gratuit</div>
+      <div class="ticket-body">
+        <ul class="facts">
+          <li><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span><span><b>Duminică, 13 decembrie</b></span></li>
+          <li><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Ora 20:00</b> (ora României) · 90 de minute</span></li>
+          <li><span class="ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span><b>Online</b>, de pe laptop sau telefon</span></li>
+        </ul>
+        <div class="cd">
+          <div class="cd-label">Cursul începe în</div>
+          <div class="countdown js-countdown">
             <div class="u"><b data-d>00</b><span>zile</span></div>
             <div class="u"><b data-h>00</b><span>ore</span></div>
             <div class="u"><b data-m>00</b><span>min</span></div>
             <div class="u"><b data-s>00</b><span>sec</span></div>
           </div>
         </div>
-      </div>
-      <a class="proof-link" href="#rezultate">
-        <span class="faces" aria-hidden="true">
-          <img src="https://i.ytimg.com/vi/RK91WbTIqW8/mqdefault.jpg" alt="" width="36" height="36">
-          <img src="https://i.ytimg.com/vi/goKr6W-B5LY/mqdefault.jpg" alt="" width="36" height="36">
-          <img src="https://i.ytimg.com/vi/657DK9b-vEo/mqdefault.jpg" alt="" width="36" height="36">
-          <img src="https://i.ytimg.com/vi/rIfDs9mJrLo/mqdefault.jpg" alt="" width="36" height="36">
-        </span>
-        <span><b>19 cursanți</b> au povestit pe cameră cum au ajuns la primii bani. <u>Vezi rezultatele ↓</u></span>
-      </a>
-    </div>
-
-    <div class="hero-media">
-      <div class="portrait">
-        <img src="assets/vlad.jpg" alt="Vlad Dumitrescu, fondatorul Academiei de Copywriting" width="900" height="1245" fetchpriority="high">
-        <div class="host-tag"><b>Vlad Dumitrescu</b><span>Gazda cursului live</span></div>
-        <div class="chips">
-          <button class="chip js-video" type="button" data-id="RK91WbTIqW8">
-            <span class="play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
-            <span><strong>7.500€/lună</strong><small>Robert, de la zero, în 6 luni</small></span>
-          </button>
-          <button class="chip js-video" type="button" data-id="rIfDs9mJrLo">
-            <span class="play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></span>
-            <span><strong>1.200€/lună</strong><small>Alex Rădoi, în 45 de zile</small></span>
-          </button>
-        </div>
+        <button class="cta js-optin" type="button"><span class="t">Da! Vreau locul meu gratuit <span class="arr" aria-hidden="true">→</span></span><span class="s">Te înscrii în 4 pași scurți</span></button>
+        <p class="note">100% gratuit. Fără card, fără obligații.</p>
       </div>
     </div>
   </div>
+  <div class="wrap">
+    <a class="proof" href="#interviuri">
+      <span class="thumbs" aria-hidden="true">
+        <img src="https://i.ytimg.com/vi/RK91WbTIqW8/mqdefault.jpg" alt="" width="54" height="34">
+        <img src="https://i.ytimg.com/vi/goKr6W-B5LY/mqdefault.jpg" alt="" width="54" height="34">
+        <img src="https://i.ytimg.com/vi/F-Cc0AIEtnc/mqdefault.jpg" alt="" width="54" height="34">
+        <img src="https://i.ytimg.com/vi/657DK9b-vEo/mqdefault.jpg" alt="" width="54" height="34">
+      </span>
+      <span><b>19 cursanți</b> au povestit pe cameră cum au ajuns la primii bani. <u>Vezi interviurile</u></span>
+    </a>
+  </div>
 </section>
 
-<!-- ================= REZULTATE ================= -->
-<section class="alt" id="rezultate">
+<!-- ================= CIFRE ================= -->
+<section class="dark" id="rezultate" style="padding:clamp(64px,8vw,96px) 0">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Rezultatele cursanților</span>
-      <h2>Cifre reale, spuse de cursanți pe cameră</h2>
-      <p class="lead">Nu promisiuni. Toate cifrele de mai jos vin din interviurile video publicate pe YouTube cu cursanții Academiei de Copywriting. Apasă pe oricare ca să-l asculți chiar pe el.</p>
-    </div>
-
     <div class="stats">
-      <div class="stat"><b class="gold">19</b><p>interviuri video cu cursanți<br><span>publice, pe YouTube</span></p></div>
-      <div class="stat"><b class="gold">7 zile</b><p>primul client, cel mai rapid<br><span>Vlad, în prima săptămână</span></p></div>
-      <div class="stat"><b class="gold">45 zile</b><p>până la 1.200€/lună<br><span>Alex Rădoi, de la zero</span></p></div>
-      <div class="stat"><b class="gold">7.500€</b><p>pe lună, după 6 luni<br><span>Robert, de la zero</span></p></div>
+      <div class="stat"><b>19</b><p>interviuri video cu cursanți</p><small>publice, pe YouTube</small></div>
+      <div class="stat"><b>7 zile</b><p>până la primul client</p><small>Vlad, cursant</small></div>
+      <div class="stat"><b>1.200€</b><p>pe lună, în 45 de zile</p><small>Alex Rădoi, de la zero</small></div>
+      <div class="stat"><b>7.500€</b><p>pe lună, după 6 luni</p><small>Robert, de la zero</small></div>
     </div>
+    <p class="src">Cifrele sunt spuse de cursanți în interviurile din playlist-ul oficial al Academiei de Copywriting.</p>
+  </div>
+</section>
 
-    <div class="tl-grid">
-      <div class="tl-intro">
-        <span class="eyebrow">Traseul</span>
-        <h3>Cât a durat până la primii bani</h3>
-        <p class="muted">Primul client, primii 1.000€, apoi 3.000€ și peste. Așa arată drumul pentru cursanții care au dat interviu, în ordinea în care au ajuns acolo.</p>
-        <button class="btn-ghost js-optin" type="button">Află cum, duminică la 20:00 <span aria-hidden="true">→</span></button>
-      </div>
-      <ol class="tl">
-        <li>
-          <div class="tl-when">Săpt. 1</div>
-          <div class="tl-items">
-            <button class="tl-item js-video" type="button" data-id="HpFLHEQdQfo"><img src="https://i.ytimg.com/vi/HpFLHEQdQfo/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>Primul client</strong><small>Vlad, în prima săptămână</small></span><span class="go" aria-hidden="true">▶</span></button>
-          </div>
-        </li>
-        <li>
-          <div class="tl-when">Săpt. 2–3</div>
-          <div class="tl-items">
-            <button class="tl-item js-video" type="button" data-id="oLh8MZRY-48"><img src="https://i.ytimg.com/vi/oLh8MZRY-48/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>Primul client semnat</strong><small>Andrei Cristian, în 2 săptămâni</small></span><span class="go" aria-hidden="true">▶</span></button>
-            <button class="tl-item js-video" type="button" data-id="q17JbHhu6X4"><img src="https://i.ytimg.com/vi/q17JbHhu6X4/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>2 clienți semnați</strong><small>Ecaterina Salcu, în primele 3 săptămâni</small></span><span class="go" aria-hidden="true">▶</span></button>
-          </div>
-        </li>
-        <li>
-          <div class="tl-when">Luna 2</div>
-          <div class="tl-items">
-            <button class="tl-item js-video" type="button" data-id="rIfDs9mJrLo"><img src="https://i.ytimg.com/vi/rIfDs9mJrLo/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>1.200€/lună</strong><small>Alex Rădoi, în 45 de zile</small></span><span class="go" aria-hidden="true">▶</span></button>
-            <button class="tl-item js-video" type="button" data-id="iaZGjlrVTwo"><img src="https://i.ytimg.com/vi/iaZGjlrVTwo/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>Peste 1.000€/lună</strong><small>Eduard Urzică, în 2 luni, și-a lăsat jobul</small></span><span class="go" aria-hidden="true">▶</span></button>
-          </div>
-        </li>
-        <li>
-          <div class="tl-when">Luna 3</div>
-          <div class="tl-items">
-            <button class="tl-item js-video" type="button" data-id="goKr6W-B5LY"><img src="https://i.ytimg.com/vi/goKr6W-B5LY/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>4.200€</strong><small>Andrei Neacșu, fost agent de vânzări</small></span><span class="go" aria-hidden="true">▶</span></button>
-            <button class="tl-item js-video" type="button" data-id="wwokZ-gSGss"><img src="https://i.ytimg.com/vi/wwokZ-gSGss/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>3.500€/lună profit</strong><small>Mario Pătran, de la zero</small></span><span class="go" aria-hidden="true">▶</span></button>
-            <button class="tl-item js-video" type="button" data-id="657DK9b-vEo"><img src="https://i.ytimg.com/vi/657DK9b-vEo/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>2.500€/lună</strong><small>Mina Susanu, cu AI Copywriting</small></span><span class="go" aria-hidden="true">▶</span></button>
-          </div>
-        </li>
-        <li>
-          <div class="tl-when">Luna 5</div>
-          <div class="tl-items">
-            <button class="tl-item js-video" type="button" data-id="F-Cc0AIEtnc"><img src="https://i.ytimg.com/vi/F-Cc0AIEtnc/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>4.000€/lună</strong><small>David, venea dintr-o fabrică de ceapă</small></span><span class="go" aria-hidden="true">▶</span></button>
-          </div>
-        </li>
-        <li>
-          <div class="tl-when">Luna 6</div>
-          <div class="tl-items">
-            <button class="tl-item js-video" type="button" data-id="RK91WbTIqW8"><img src="https://i.ytimg.com/vi/RK91WbTIqW8/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>7.500€/lună</strong><small>Robert, de la zero</small></span><span class="go" aria-hidden="true">▶</span></button>
-            <button class="tl-item js-video" type="button" data-id="Jr_A1ZR0xSo"><img src="https://i.ytimg.com/vi/Jr_A1ZR0xSo/mqdefault.jpg" alt="" loading="lazy" width="76" height="43"><span class="t"><strong>2.500€/lună</strong><small>Lucian</small></span><span class="go" aria-hidden="true">▶</span></button>
-          </div>
-        </li>
-      </ol>
+<!-- ================= CE VEI DESCOPERI ================= -->
+<section id="program">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Ce afli duminică seara</span>
+      <h2 class="h2">La acest curs gratuit vei descoperi:</h2>
+    </div>
+    <ol class="disc">
+      <li><span class="n">1</span><div><h3>De ce AI Copywriting e <mark>cel mai accesibil model de business</mark> din online acum</h3><p>Cererea din partea companiilor e enormă, iar copywriterii buni sunt puțini. Afli de ce e momentul potrivit să intri acum.</p></div></li>
+      <li><span class="n">2</span><div><h3>Cum folosești AI-ul ca să facă <mark>90% din muncă</mark> pentru tine</h3><p>Nu trebuie să fii scriitor. Vezi exact cum structurezi procesul ca să livrezi rapid și profesionist.</p></div></li>
+      <li><span class="n">3</span><div><h3>Cum găsești <mark>primii clienți plătitori</mark>, chiar dacă nu ai portofoliu</h3><p>Strategia cu care cursanții semnează primii clienți în primele săptămâni, fără experiență anterioară.</p></div></li>
+      <li><span class="n">4</span><div><h3>Cât poți câștiga <mark>realist</mark> și în cât timp</h3><p>Cifre reale de la cursanți reali, nu promisiuni. Traseul de la zero la primii 1.000€, 3.000€ și 5.000€ pe lună.</p></div></li>
+    </ol>
+    <div class="cta-wrap">
+      <button class="cta js-optin" type="button"><span class="t">Da! Vreau locul meu gratuit <span class="arr" aria-hidden="true">→</span></span><span class="s">Duminică, 13 decembrie, ora 20:00</span></button>
     </div>
   </div>
 </section>
 
-<!-- ================= INTERVIURI VIDEO ================= -->
-<section id="interviuri">
+<!-- ================= INTERVIURI ================= -->
+<section class="tint" id="interviuri">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Interviuri video</span>
-      <h2>Nu ne crede pe noi. Ascultă-i pe ei.</h2>
-      <p class="lead">Oameni din corporații, din vânzări, din fabrici sau încă la facultate. Fiecare povestește de unde a pornit, ce a făcut și cât câștigă acum.</p>
+    <div class="head">
+      <span class="kicker">Rezultatele cursanților</span>
+      <h2 class="h2">Nu ne crede pe cuvânt. <mark>Ascultă-i pe ei.</mark></h2>
+      <p class="intro">Oameni din corporații, din vânzări, dintr-o fabrică sau încă la facultate. Fiecare povestește pe cameră de unde a pornit, ce a făcut și cât câștigă acum.</p>
     </div>
     <div class="vgrid js-vgrid"></div>
-    <noscript><p class="muted">Vezi toate interviurile pe <a href="https://www.youtube.com/playlist?list=PLDcLRFvTL974">YouTube</a>.</p></noscript>
+    <noscript><p class="center">Vezi toate interviurile pe <a href="https://www.youtube.com/playlist?list=PLDcLRFvTL974">YouTube</a>.</p></noscript>
     <div class="more-row">
-      <button class="btn-ghost js-more-videos" type="button">Vezi toate cele 19 interviuri <span aria-hidden="true">↓</span></button>
-      <a class="btn-ghost" href="https://www.youtube.com/playlist?list=PLDcLRFvTL974" target="_blank" rel="noopener">Playlist-ul pe YouTube <span aria-hidden="true">↗</span></a>
+      <button class="link-btn js-more-videos" type="button">Vezi toate cele 19 interviuri ↓</button>
+      <a class="link-btn" href="https://www.youtube.com/playlist?list=PLDcLRFvTL974" target="_blank" rel="noopener">Playlist-ul complet pe YouTube ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRASEU ================= -->
+<section id="traseu">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Cât durează, de fapt</span>
+      <h2 class="h2">De la zero la primii bani: cât a durat pentru ei</h2>
+    </div>
+    <div class="tbl">
+      <div class="row"><span class="when">Săptămâna 1</span><span class="what"><b>Primul client.</b> Vlad</span><button class="watch js-video" type="button" data-id="HpFLHEQdQfo" aria-label="Vezi interviul cu Vlad"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Săptămâna 2</span><span class="what"><b>Primul client semnat.</b> Andrei Cristian</span><button class="watch js-video" type="button" data-id="oLh8MZRY-48" aria-label="Vezi interviul cu Andrei Cristian"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Săptămâna 3</span><span class="what"><b>2 clienți semnați.</b> Ecaterina Salcu</span><button class="watch js-video" type="button" data-id="q17JbHhu6X4" aria-label="Vezi interviul cu Ecaterina Salcu"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Ziua 45</span><span class="what"><b>1.200€/lună.</b> Alex Rădoi</span><button class="watch js-video" type="button" data-id="rIfDs9mJrLo" aria-label="Vezi interviul cu Alex Rădoi"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Luna 2</span><span class="what"><b>Peste 1.000€/lună.</b> Eduard Urzică, care și-a lăsat jobul</span><button class="watch js-video" type="button" data-id="iaZGjlrVTwo" aria-label="Vezi interviul cu Eduard Urzică"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Luna 3</span><span class="what"><b>4.200€.</b> Andrei Neacșu, fost agent de vânzări</span><button class="watch js-video" type="button" data-id="goKr6W-B5LY" aria-label="Vezi interviul cu Andrei Neacșu"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Luna 3</span><span class="what"><b>3.500€/lună profit.</b> Mario Pătran</span><button class="watch js-video" type="button" data-id="wwokZ-gSGss" aria-label="Vezi interviul cu Mario Pătran"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Luna 5</span><span class="what"><b>4.000€/lună.</b> David, care lucra într-o fabrică de ceapă</span><button class="watch js-video" type="button" data-id="F-Cc0AIEtnc" aria-label="Vezi interviul cu David"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+      <div class="row"><span class="when">Luna 6</span><span class="what"><b>7.500€/lună.</b> Robert, de la zero</span><button class="watch js-video" type="button" data-id="RK91WbTIqW8" aria-label="Vezi interviul cu Robert"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Vezi interviul</button></div>
+    </div>
+    <div class="cta-wrap">
+      <button class="cta js-optin" type="button"><span class="t">Vreau să aflu cum au făcut <span class="arr" aria-hidden="true">→</span></span><span class="s">Curs live gratuit · duminică, ora 20:00</span></button>
     </div>
   </div>
 </section>
 
 <!-- ================= WINS ================= -->
-<section class="alt" id="wins">
+<section class="tint" id="wins">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Din comunitate</span>
-      <h2>Mesaje din canalul #wins, așa cum au fost scrise</h2>
-      <p class="lead">Contracte semnate, primele facturi, luni record. Capturi din grupul cursanților, de la oameni care acum câteva săptămâni nu aveau niciun client.</p>
+    <div class="head">
+      <span class="kicker">Din grupul cursanților</span>
+      <h2 class="h2">Contracte semnate, primele facturi, luni record</h2>
+      <p class="intro">Capturi din canalul #wins al comunității, exact cum au fost scrise. Apasă pe oricare ca s-o mărești.</p>
     </div>
     <div class="wall js-wall"></div>
     <div class="more-row">
-      <button class="btn-ghost js-more-wins" type="button">Vezi toate mesajele <span aria-hidden="true">↓</span></button>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PROGRAM ================= -->
-<section id="program">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Ce vei descoperi</span>
-      <h2>În 90 de minute îți arăt tot sistemul</h2>
-    </div>
-    <div class="agenda">
-      <article class="ag">
-        <span class="n gold">01</span>
-        <h3>De ce AI Copywriting e cel mai accesibil model de business din online acum</h3>
-        <p>Cererea din partea companiilor e enormă, iar copywriterii buni sunt puțini. De ce e momentul potrivit să intri acum.</p>
-      </article>
-      <article class="ag">
-        <span class="n gold">02</span>
-        <h3>Cum folosești AI-ul ca să facă 90% din muncă pentru tine</h3>
-        <p>Nu trebuie să fii scriitor. Îți arăt exact cum structurezi procesul ca să livrezi rapid și profesionist.</p>
-      </article>
-      <article class="ag">
-        <span class="n gold">03</span>
-        <h3>Cum găsești primii clienți plătitori, chiar dacă nu ai portofoliu</h3>
-        <p>Strategia exactă cu care cursanții semnează primii clienți în primele săptămâni, fără experiență anterioară.</p>
-      </article>
-      <article class="ag">
-        <span class="n gold">04</span>
-        <h3>Cât poți câștiga realist și în cât timp</h3>
-        <p>Cifre reale de la cursanți reali. Traseul de la zero la primii 1.000€, 3.000€ și 5.000€ pe lună.</p>
-      </article>
-    </div>
-    <div class="center-cta">
-      <button class="btn js-optin" type="button">Vreau locul meu gratuit <span class="arr" aria-hidden="true">→</span></button>
-      <p class="cta-note"><span class="dot-live" aria-hidden="true"></span>Live · Duminică, 13 decembrie, ora 20:00</p>
+      <button class="link-btn js-more-wins" type="button">Vezi toate mesajele ↓</button>
     </div>
   </div>
 </section>
 
 <!-- ================= GAZDA ================= -->
-<section class="alt host" id="gazda">
-  <div class="wrap host-grid">
-    <div class="host-photo">
+<section id="gazda">
+  <div class="wrap letter">
+    <div class="letter-photo">
       <img src="assets/vlad-scena.webp" alt="Vlad Dumitrescu vorbind pe scenă, la un eveniment al academiei" width="720" height="900" loading="lazy">
     </div>
     <div>
-      <span class="eyebrow">Gazda cursului</span>
-      <h2>Vlad Dumitrescu, de la livrări pe Glovo la un business de peste 200.000€ pe an</h2>
-      <div class="story">
+      <span class="kicker">Cine îți ține cursul</span>
+      <h2 class="h2">Acum câțiva ani făceam livrări pe Glovo pentru 800€ pe lună</h2>
+      <div class="copy">
         <p>Am început de la zero. Am pierdut bani pe Amazon, am încercat dropshipping fără rezultate și am ajuns să fac livrări pe Glovo ca să mă întrețin, cu <strong>800€ pe lună</strong>.</p>
-        <p>Într-o zi am descoperit copywriting-ul și AI-ul. Am muncit constant, am construit pas cu pas și în 2 ani am ajuns la un business de <strong>peste 200.000€ pe an, cu 97% profit</strong>.</p>
-        <p>Astăzi conduc cel mai mare program de formare AI Copywriteri din România. La curs îți arăt exact ce am făcut, fără să sar peste nicio parte.</p>
+        <p>Într-o zi am descoperit copywriting-ul și AI-ul. Am muncit constant, am construit pas cu pas și în 2 ani am ajuns la <mark>un business de peste 200.000€ pe an, cu 97% profit</mark>.</p>
+        <p>Astăzi conduc cel mai mare program de formare AI Copywriteri din România. Duminică îți arăt exact ce am făcut, fără să sar peste nicio parte.</p>
+        <p class="sign">Vlad Dumitrescu<span>Fondator, Academia de Copywriting</span></p>
+        <button class="receipt js-zoom" type="button" data-src="assets/vlad-smartbill.jpg" data-alt="Raport SmartBill: vânzări de 1.022.389 lei anul trecut">
+          <img src="assets/vlad-smartbill.jpg" alt="" loading="lazy" width="120" height="75">
+          <span><b>1.022.389 lei</b><span>vânzări anul trecut, din raportul SmartBill al agenției. Apasă ca să mărești.</span></span>
+        </button>
       </div>
-      <div class="host-stats">
-        <div class="hs"><b>800€</b><span>pe lună, din livrări</span></div>
-        <div class="hs"><b class="gold">200k€+</b><span>pe an, după 2 ani</span></div>
-        <div class="hs"><b class="gold">97%</b><span>marjă de profit</span></div>
-      </div>
-      <button class="proof-strip js-zoom" type="button" data-src="assets/vlad-smartbill.jpg" data-alt="Raport SmartBill: vânzări de 1.022.389 lei anul trecut">
-        <img src="assets/vlad-smartbill.jpg" alt="" loading="lazy" width="112" height="70">
-        <span><b>1.022.389 lei</b><span>vânzări anul trecut, din raportul SmartBill al agenției. Apasă ca să mărești.</span></span>
-      </button>
     </div>
   </div>
 </section>
 
 <!-- ================= PENTRU CINE ================= -->
-<section id="pentru-cine">
+<section class="tint" id="pentru-cine">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">E pentru tine?</span>
-      <h2>Cursul e pentru oameni care vor un skill nou, nu bani peste noapte</h2>
+    <div class="head">
+      <span class="kicker">Fii sincer cu tine</span>
+      <h2 class="h2">Cursul ăsta e pentru tine?</h2>
     </div>
     <div class="fit">
-      <div class="fit-card yes">
-        <h3>Da, e pentru tine dacă</h3>
+      <div class="fit-col yes">
+        <h3>Da, dacă:</h3>
         <ul>
           <li><i aria-hidden="true">✓</i>Vrei un venit suplimentar sau o tranziție din jobul actual</li>
           <li><i aria-hidden="true">✓</i>Ești dispus să înveți un skill nou în 1–2 luni</li>
@@ -673,8 +572,8 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
           <li><i aria-hidden="true">✓</i>Știi să scrii corect în română sau engleză</li>
         </ul>
       </div>
-      <div class="fit-card no">
-        <h3>Nu e pentru tine dacă</h3>
+      <div class="fit-col no">
+        <h3>Nu, dacă:</h3>
         <ul>
           <li><i aria-hidden="true">✕</i>Cauți o sursă de venit fără niciun efort</li>
           <li><i aria-hidden="true">✕</i>Vrei rezultate peste noapte fără să aplici nimic</li>
@@ -685,37 +584,50 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
   </div>
 </section>
 
-<!-- ================= FINAL CTA + FAQ ================= -->
-<section class="alt final" id="inscriere">
+<!-- ================= INSCRIERE ================= -->
+<section id="inscriere">
   <div class="wrap">
-    <span class="eyebrow">Curs live gratuit</span>
-    <h2>Duminică, 13 decembrie, la 20:00. Locul tău e gratuit.</h2>
-    <p class="lead">90 de minute în care vezi tot sistemul: cum lucrezi cu AI-ul, cum găsești primii clienți și cât poți câștiga realist.</p>
-    <div class="countdown js-countdown" aria-live="off">
-      <div class="u"><b data-d>00</b><span>zile</span></div>
-      <div class="u"><b data-h>00</b><span>ore</span></div>
-      <div class="u"><b data-m>00</b><span>min</span></div>
-      <div class="u"><b data-s>00</b><span>sec</span></div>
+    <div class="final-box">
+      <span class="kicker">Curs live · 100% gratuit</span>
+      <h2 class="h2">Rezervă-ți locul pentru duminică, 13 decembrie, la 20:00</h2>
+      <p class="intro">90 de minute în care vezi tot sistemul: cum lucrezi cu AI-ul, cum găsești primii clienți și cât poți câștiga realist.</p>
+      <div class="countdown js-countdown">
+        <div class="u"><b data-d>00</b><span>zile</span></div>
+        <div class="u"><b data-h>00</b><span>ore</span></div>
+        <div class="u"><b data-m>00</b><span>min</span></div>
+        <div class="u"><b data-s>00</b><span>sec</span></div>
+      </div>
+      <div class="cta-wrap">
+        <button class="cta js-optin" type="button"><span class="t">Da! Vreau locul meu gratuit <span class="arr" aria-hidden="true">→</span></span><span class="s">Te înscrii în 4 pași scurți</span></button>
+        <div class="cta-meta">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>100% gratuit</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Online, live</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Fără experiență necesară</span>
+        </div>
+      </div>
     </div>
-    <button class="btn js-optin" type="button">Vreau locul meu gratuit <span class="arr" aria-hidden="true">→</span></button>
+  </div>
+</section>
 
+<!-- ================= FAQ ================= -->
+<section class="tint" id="intrebari">
+  <div class="wrap">
+    <div class="head"><h2 class="h2">Întrebări frecvente</h2></div>
     <div class="faq">
-      <details>
-        <summary>Cât costă cursul?</summary>
-        <p>Nimic. Cursul live e 100% gratuit. Te înscrii din formularul de pe pagină.</p>
-      </details>
-      <details>
-        <summary>Am nevoie de experiență sau de talent la scris?</summary>
-        <p>Nu. Ai nevoie doar să știi să scrii corect în română sau engleză. Restul îl structurezi cu ajutorul AI-ului, iar la curs vezi exact cum.</p>
-      </details>
-      <details>
-        <summary>Cât durează și unde are loc?</summary>
-        <p>Aproximativ 90 de minute, online, duminică, 13 decembrie, de la ora 20:00. Poți urmări de pe laptop sau de pe telefon.</p>
-      </details>
-      <details>
-        <summary>Rezultatele de pe pagină sunt garantate?</summary>
-        <p>Nu. Sunt rezultatele unor cursanți reali, spuse de ei în interviuri publice și în comunitate. Ale tale depind de cât timp aloci și de cât aplici.</p>
-      </details>
+      <details><summary>Cât costă cursul?</summary><p>Nimic. Cursul live e 100% gratuit. Te înscrii din formularul de pe pagină.</p></details>
+      <details><summary>Am nevoie de experiență sau de talent la scris?</summary><p>Nu. Ai nevoie doar să știi să scrii corect în română sau engleză. Restul îl structurezi cu ajutorul AI-ului, iar la curs vezi exact cum.</p></details>
+      <details><summary>Cât durează și unde are loc?</summary><p>Aproximativ 90 de minute, online, duminică, 13 decembrie, de la ora 20:00. Poți urmări de pe laptop sau de pe telefon.</p></details>
+      <details><summary>Rezultatele de pe pagină sunt garantate?</summary><p>Nu. Sunt rezultatele unor cursanți reali, spuse de ei în interviuri publice și în comunitate. Ale tale depind de cât timp aloci și de cât aplici.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= P.S. ================= -->
+<section id="ps">
+  <div class="wrap">
+    <div class="ps">
+      <p><span class="lbl">P.S.</span> Dacă ai sărit direct la final, uite pe scurt: duminică, 13 decembrie, la ora 20:00, Vlad Dumitrescu îți arată live și gratuit cum folosești AI ca să scrii texte de marketing pentru companii și cum găsești primii clienți, chiar fără experiență.</p>
+      <p><span class="lbl">P.P.S.</span> 19 cursanți au povestit deja pe cameră cum au făcut asta, de la primul client în prima săptămână până la 7.500€ pe lună. Duminică afli cum. <button class="link-btn js-optin" type="button" style="min-height:0;padding:0;font-size:inherit">Rezervă-ți locul gratuit →</button></p>
     </div>
   </div>
 </section>
@@ -724,18 +636,17 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
 
 <footer>
   <div class="wrap">
-    <p class="disc">Disclaimer: Conținutul acestui site și al programelor noastre este destinat exclusiv scopurilor educaționale și informative. Nu garantăm venituri, clienți, contracte și nu facem promisiuni financiare. Rezultatele prezentate aparțin unor cursanți ai Academiei de Copywriting, sunt preluate din interviuri publice și din mesajele lor din comunitate și nu reprezintă rezultate tipice. Rezultatele pot varia în funcție de implicare, timpul alocat, execuție și alți factori individuali. Prin utilizarea website-ului și a materialelor noastre, confirmați că înțelegeți că nu există nicio promisiune de rezultat între dumneavoastră și Prestator ori reprezentanții săi.</p>
+    <p class="disc-txt">Disclaimer: Conținutul acestui site și al programelor noastre este destinat exclusiv scopurilor educaționale și informative. Nu garantăm venituri, clienți, contracte și nu facem promisiuni financiare. Rezultatele prezentate aparțin unor cursanți ai Academiei de Copywriting, sunt preluate din interviuri publice și din mesajele lor din comunitate și nu reprezintă rezultate tipice. Rezultatele pot varia în funcție de implicare, timpul alocat, execuție și alți factori individuali. Prin utilizarea website-ului și a materialelor noastre, confirmați că înțelegeți că nu există nicio promisiune de rezultat între dumneavoastră și Prestator ori reprezentanții săi.</p>
     <div class="anpc">
       <a href="https://anpc.ro/ce-este-sal/" target="_blank" rel="noopener"><img src="assets/anpc-sal.png" alt="ANPC – Soluționarea alternativă a litigiilor" loading="lazy" width="200" height="48"></a>
       <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener"><img src="assets/anpc-sol.png" alt="Soluționarea online a litigiilor" loading="lazy" width="200" height="48"></a>
     </div>
-    <p class="copy">© 2026 Academia de Copywriting. Toate drepturile rezervate.</p>
+    <p class="copyr">© 2026 Academia de Copywriting. Toate drepturile rezervate.</p>
   </div>
 </footer>
 
 <div class="mbar" aria-hidden="true">
-  <div class="when"><b>Curs live gratuit</b>Duminică, 13 dec., ora 20:00</div>
-  <button class="btn js-optin" type="button" tabindex="-1">Rezervă locul <span class="arr" aria-hidden="true">→</span></button>
+  <button class="cta js-optin" type="button" tabindex="-1"><span class="t">Vreau locul meu gratuit <span class="arr" aria-hidden="true">→</span></span><span class="s">Duminică, 13 dec., ora 20:00</span></button>
 </div>
 
 <dialog class="fdlg js-dlg-form" aria-labelledby="f-title">
@@ -750,7 +661,7 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
 
     <form class="js-optin-form" novalidate>
       <div class="fstep" data-field="name">
-        <label class="fq" for="f-name"><span class="fnum">1 →</span>Cum te numești?<sup>*</sup></label>
+        <label class="fq" for="f-name"><span class="fnum">1</span>Cum te numești?<sup>*</sup></label>
         <p class="fhint">Numele și prenumele, ca să știm cum să ți ne adresăm.</p>
         <input id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" placeholder="Scrie numele aici…" required>
         <p class="ferr" role="alert"></p>
@@ -758,7 +669,7 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
       </div>
 
       <div class="fstep" data-field="email">
-        <label class="fq" for="f-email"><span class="fnum">2 →</span>Pe ce email îți trimitem detaliile<span class="js-fname"></span>?<sup>*</sup></label>
+        <label class="fq" for="f-email"><span class="fnum">2</span>Pe ce email îți trimitem detaliile<span class="js-fname"></span>?<sup>*</sup></label>
         <p class="fhint">Ca să te putem anunța despre cursul de duminică.</p>
         <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="nume@exemplu.ro" required>
         <p class="ferr" role="alert"></p>
@@ -766,7 +677,7 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
       </div>
 
       <div class="fstep" data-field="phone">
-        <label class="fq" for="f-phone"><span class="fnum">3 →</span>Numărul tău de telefon</label>
+        <label class="fq" for="f-phone"><span class="fnum">3</span>Numărul tău de telefon</label>
         <p class="fhint">Opțional. Îl poți lăsa gol.</p>
         <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="07xx xxx xxx">
         <p class="ferr" role="alert"></p>
@@ -775,7 +686,7 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
 
       <div class="fstep" data-field="occupation">
         <fieldset style="border:0;margin:0;padding:0;min-width:0">
-          <legend class="fq"><span class="fnum">4 →</span>Ocupația ta<sup>*</sup></legend>
+          <legend class="fq"><span class="fnum">4</span>Ocupația ta<sup>*</sup></legend>
           <div class="opts" role="radiogroup">
             <label class="opt" data-key="A"><input type="radio" name="occupation" value="Angajat Full Time"><span class="k">A</span>Angajat Full Time<svg class="tick" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
             <label class="opt" data-key="B"><input type="radio" name="occupation" value="Angajat Part Time"><span class="k">B</span>Angajat Part Time<svg class="tick" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></label>
@@ -985,11 +896,11 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
 
   /* ========== Interviuri ========== */
   var vgrid = document.querySelector('.js-vgrid');
-  var playSvg = '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';
+  var playSvg = '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   vgrid.innerHTML = VIDEOS.map(function(v,i){
     return '<button type="button" class="vcard js-video'+(i>=VIDEOS_VISIBLE?' is-hidden':'')+'" data-id="'+v.id+'" aria-label="Interviu: '+v.name+', '+v.big+'. '+v.line+'">'+
       '<span class="vthumb"><img src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><span class="play">'+playSvg+'</span><span class="dur">'+v.dur+'</span></span>'+
-      '<span class="vbody"><span class="vname">'+v.name+'</span><span class="vbig gold">'+v.big+'</span><span class="vline">'+v.line+'</span></span></button>';
+      '<span class="vbody"><span class="vbig"><mark>'+v.big+'</mark></span><span class="vline">'+v.line+'</span><span class="vname">'+v.name+'</span></span></button>';
   }).join('');
   var moreV = document.querySelector('.js-more-videos');
   moreV.addEventListener('click',function(){ vgrid.querySelectorAll('.is-hidden').forEach(function(el){el.classList.remove('is-hidden');}); moreV.remove(); });
@@ -1022,11 +933,16 @@ dialog::backdrop{background:rgba(5,4,3,.86);backdrop-filter:blur(6px)}
   });
 
   /* ========== Bara de jos pe mobil ========== */
-  var mbar = document.querySelector('.mbar'), hero = document.querySelector('.hero'), fin = document.getElementById('inscriere');
+  /* apare oricând niciun buton galben din pagină nu e pe ecran (și nu suntem la secțiunea finală) */
+  var mbar = document.querySelector('.mbar'), fin = document.getElementById('inscriere');
   if('IntersectionObserver' in window){
-    var heroVis = true, finVis = false;
-    function upd(){ var on = !heroVis && !finVis; mbar.classList.toggle('show', on); mbar.setAttribute('aria-hidden', on?'false':'true'); mbar.querySelector('button').tabIndex = on?0:-1; }
-    new IntersectionObserver(function(es){ heroVis = es[0].isIntersecting; upd(); }).observe(hero);
+    var seen = [], finVis = false;
+    function upd(){ var on = seen.length === 0 && !finVis; mbar.classList.toggle('show', on); mbar.setAttribute('aria-hidden', on?'false':'true'); mbar.querySelector('button').tabIndex = on?0:-1; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ var i = seen.indexOf(e.target); if(e.isIntersecting && i < 0) seen.push(e.target); if(!e.isIntersecting && i > -1) seen.splice(i,1); });
+      upd();
+    });
+    [].forEach.call(document.querySelectorAll('main .cta.js-optin'), function(c){ io.observe(c); });
     new IntersectionObserver(function(es){ finVis = es[0].isIntersecting; upd(); },{threshold:.15}).observe(fin);
   }
 })();
